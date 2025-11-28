@@ -279,7 +279,7 @@ export const EXPERIENCE_DATA = [
 export const EDUCATION_DATA = [
   {
     degree: "Bachelor of Engineering in Computer Engineering",
-    College: "Gec(Surat)",
+    institution: "Gec(Surat)",
     duration: "2023 - 2027",
     description: "Focused on software development, data structures, algorithms, and machine learning.",
   },
