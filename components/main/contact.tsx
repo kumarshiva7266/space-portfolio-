@@ -53,8 +53,7 @@ export const Contact = () => {
                     Get In Touch
                 </h1>
                 <p className="text-gray-300 text-center max-w-[600px] text-lg">
-                    Ready to bring your ideas to life? Let's discuss your project and create
-                    something amazing together.
+                    I'm available for freelance and full time work.
                 </p>
             </div>
 
