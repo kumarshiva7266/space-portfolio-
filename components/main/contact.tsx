@@ -53,7 +53,7 @@ export const Contact = () => {
                     Get In Touch
                 </h1>
                 <p className="text-gray-300 text-center max-w-[600px] text-lg">
-                    I'm available for freelance and full time work.
+                    I&apos;m available for freelance and full time work.
                 </p>
             </div>
 
