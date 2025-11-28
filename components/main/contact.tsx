@@ -52,7 +52,7 @@ export const Contact = () => {
                 <h1 className="text-[40px] font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 py-10 text-center">
                     Get In Touch
                 </h1>
-                <p className="text-gray-300 text-center max-w-[600px] text-lg">
+                <p>
                     I&apos;m available for freelance and full time work.
                 </p>
             </div>
