@@ -41,7 +41,7 @@ export const Projects = () => {
             Interested in working together?
           </h2>
           <p className="text-gray-300">
-            I'm always open to discussing new projects, creative ideas or
+            I&apos;m always open to discussing new projects, creative ideas or
             opportunities to be part of your visions.
           </p>
         </div>
