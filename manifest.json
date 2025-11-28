@@ -1,0 +1,12 @@
+{
+  "name": "testsprite",
+  "version": "1.0.0",
+  "entry_point": "dist/server.js",
+  "tools": [
+    {
+      "name": "your_tool_name",
+      "input_schema": {},
+      "output_schema": {}
+    }
+  ]
+}
