@@ -102,7 +102,7 @@ A stunning, interactive portfolio website built with Next.js 14, featuring smoot
 
 ## 📝 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is under the [MIT License](LICENSE).
 
 ---
 
