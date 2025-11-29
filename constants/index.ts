@@ -410,7 +410,7 @@ export const PROJECTS_BY_CATEGORY = [
         title: "Mobile Phone Price Prediction Streamlit App",
         description:
           "Made Project Of Unified Mentor FFor Internship,A Streamlit app that utilizes machine learning algorithms to detect fraudulent activities in financial transactions, providing users with real-time analysis and insights.",
-        image: "/projects/project3.jpg",
+        image: "/projects/Project3.jpg",
         link: "https://fraud-detection-ump1.streamlit.app/",
         githubLink: "https://github.com/JeimeenChaudhari/Mobile-Phone-Pricing-UMP4",
         techStack: ['Streamlit', 'Python', 'Scikit-learn', 'Pandas', 'Plotly', 'Machine Learning'],
