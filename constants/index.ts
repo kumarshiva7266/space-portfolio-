@@ -318,7 +318,7 @@ export const PROJECTS = [
     title: "Battery_BMS_Dashboard",
     description:
       "A comprehensive dashboard for monitoring and managing battery management systems (BMS) in electric vehicles, providing real-time data visualization and analytics.",
-    image: "/projects/battery-bms.jpg",
+    image: "/projects/Battery-Bms.jpg",
     link: "https://bms-dashboardflow.streamlit.app/",
     githubLink: "https://github.com/JeimeenChaudhari/BMS_dashboard",
     techStack: ['Streamlit', 'Python', 'Pandas', 'DashBoard'],
@@ -342,7 +342,7 @@ export const PROJECTS_BY_CATEGORY = [
         title: "Chattube-AI",
         description:
           'ChatTube AI is an interactive web tool that transforms any YouTube video into a smart conversation. Just paste a link and start asking questions. It instantly provides summaries, insights, timestamps, explanations, and topic breakdowns, helping you learn faster, understand deeper, and extract key information without watching the entire video.',
-        image: "/projects/chattube-ai.png",
+        image: "/projects/Chattube-ai.png",
         link: "https://chattube-ai.vercel.app/",
         githubLink: "https://github.com/JeimeenChaudhari/Chattube_AI",
         techStack: ["Next.js", "React", "Tailwind CSS", "Vercel", "AI Integration (Gemini / OpenAI)"],
@@ -365,7 +365,7 @@ export const PROJECTS_BY_CATEGORY = [
         title: "Battery_BMS_Dashboard",
         description:
           "A comprehensive dashboard for monitoring and managing battery management systems (BMS) in electric vehicles, providing real-time data visualization and analytics.",
-        image: "/projects/battery-bms.jpg",
+        image: "/projects/Battery-Bms.jpg",
         link: "https://bms-dashboardflow.streamlit.app/",
         githubLink: "https://github.com/JeimeenChaudhari/BMS_dashboard",
         techStack: ['Streamlit', 'Python', 'Pandas', 'DashBoard'],
@@ -374,7 +374,7 @@ export const PROJECTS_BY_CATEGORY = [
         title: "Cell System",
         description:
           "An advanced battery cell management system designed to optimize performance, enhance safety, and extend the lifespan of battery cells through intelligent monitoring and control mechanisms.",
-        image: "/projects/cell-system.png",
+        image: "/projects/Cell-system.png",
         link: "https://cellsystem.streamlit.app/",
         githubLink: "https://github.com/JeimeenChaudhari/CellSystem",
         techStack: ['Streamlit', 'Python', 'Pandas', 'Plotly'],
@@ -427,7 +427,7 @@ export const FOOTER_DATA = [
       {
         name: "YouTube",
         icon: FaYoutube,
-        link: "https://youtube.com",
+        link: "https://youtube.com/@jeimen_editzzz",
       },
       {
         name: "GitHub",
@@ -437,7 +437,7 @@ export const FOOTER_DATA = [
       {
         name: "Discord",
         icon: RxDiscordLogo,
-        link: "https://discord.com",
+        link: "https://discord.gg/v5rthNq8hr",
       },
     ],
   },

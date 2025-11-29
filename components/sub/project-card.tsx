@@ -116,7 +116,7 @@ export const ProjectCard = ({
             className="flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-purple-500 to-cyan-500 text-white hover:shadow-lg hover:shadow-purple-500/50 transition-all duration-300"
           >
             <RxExternalLink size={20} />
-            <span>Live Demo</span>
+            <span>Live Link</span>
           </Link>
         </div>
       </div>
