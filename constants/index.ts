@@ -287,7 +287,7 @@ export const EDUCATION_DATA = [
 
 export const PROJECTS = [
   {
-    title: "Batman-cj",
+    title: "Batman-Theme-Website",
     description:
       'interactive web experience inspired by the Batman universe. It delivers a cinematic UI with smooth animations, dark-themed aesthetics, and engaging transitions. Built for showcasing creativity and frontend skills, it highlights modern design, responsiveness, and a premium user interface tailored for an immersive browsing experience.',
     image: "/projects/batman-cj.png",
@@ -348,7 +348,7 @@ export const PROJECTS_BY_CATEGORY = [
         techStack: ["Next.js", "React", "Tailwind CSS", "Vercel", "AI Integration (Gemini / OpenAI)"],
       },
       {
-        title: "Batman-cj",
+        title: "Batman-Theme-website",
         description:
           'interactive web experience inspired by the Batman universe. It delivers a cinematic UI with smooth animations, dark-themed aesthetics, and engaging transitions. Built for showcasing creativity and frontend skills, it highlights modern design, responsiveness, and a premium user interface tailored for an immersive browsing experience.',
         image: "/projects/batman-cj.png",
