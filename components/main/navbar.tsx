@@ -19,7 +19,7 @@ export const Navbar = () => {
           <div className="flex items-center">
             <div onClick={() => setIsImageModalOpen(true)}>
               <Image
-                src="/jeimeen-photo-2.jpg"
+                src="/shiva1.jpg"
                 alt="Logo"
                 width={70}
                 height={70}
@@ -28,7 +28,7 @@ export const Navbar = () => {
               />
             </div>
             <Link href="#about-me" className="hidden md:flex md:selffont-bold ml-[10px] text-gray-300 hover:text-purple-400 transition">
-              Jeimeen (Jony)
+              
             </Link>
           </div>
 
@@ -143,8 +143,8 @@ export const Navbar = () => {
               onClick={(e) => e.stopPropagation()}
             >
               <Image
-                src="/jeimeen-photo-2.jpg"
-                alt="Jeimeen (Jony)"
+                src="/shiva1.jpg"
+                alt="Shiva"
                 width={800}
                 height={800}
                 className="rounded-lg shadow-2xl object-contain"

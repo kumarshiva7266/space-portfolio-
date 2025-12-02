@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const source = 'C:\\Users\\JEIMEEN\\.gemini\\antigravity\\brain\\6c58c337-0a92-4104-961f-33a97ed379d6\\uploaded_image_1763999713497.jpg';
-const dest = path.join(__dirname, 'public', 'jeimeen-photo.jpg');
+const dest = path.join(__dirname, 'public', 'shiva.jpg');
 
 try {
     fs.copyFileSync(source, dest);

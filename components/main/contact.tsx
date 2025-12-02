@@ -25,7 +25,7 @@ export const Contact = () => {
         setIsSubmitting(true);
 
         // Create mailto link with form data
-        const mailtoLink = `mailto:jeimeen3001@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(
+        const mailtoLink = `mailto:shiva.cloudray0303@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(
             `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
         )}`;
 
@@ -61,7 +61,7 @@ export const Contact = () => {
                 {/* Left Side - Contact Info */}
                 <div className="flex flex-col gap-8 w-full md:w-1/2">
                     <a
-                        href="mailto:jeimeen3001@gmail.com"
+                        href="mailto:shiva.cloudray0303@gmail.com"
                         className="flex items-center gap-4 p-4 rounded-lg border border-[#2A0E61] bg-[#0300145e] hover:bg-[#2A0E61] transition-all duration-300 cursor-pointer group"
                     >
                         <div className="p-3 rounded-full bg-[#2A0E61] group-hover:bg-white transition-colors duration-300">
@@ -69,12 +69,12 @@ export const Contact = () => {
                         </div>
                         <div className="flex flex-col">
                             <span className="text-gray-200 font-semibold text-lg">Email</span>
-                            <span className="text-gray-400">jeimeen3001@gmail.com</span>
+                            <span className="text-gray-400">shiva.cloudray0303@gmail.com</span>
                         </div>
                     </a>
 
                     <a
-                        href="tel:+919316101640"
+                        href="tel:+91 726-699-0591"
                         className="flex items-center gap-4 p-4 rounded-lg border border-[#2A0E61] bg-[#0300145e] hover:bg-[#2A0E61] transition-all duration-300 cursor-pointer group"
                     >
                         <div className="p-3 rounded-full bg-[#2A0E61] group-hover:bg-white transition-colors duration-300">
@@ -82,7 +82,7 @@ export const Contact = () => {
                         </div>
                         <div className="flex flex-col">
                             <span className="text-gray-200 font-semibold text-lg">Phone</span>
-                            <span className="text-gray-400">+91 9316101640</span>
+                            <span className="text-gray-400">+91 726-699-0591</span>
                         </div>
                     </a>
 
@@ -92,7 +92,7 @@ export const Contact = () => {
                         </div>
                         <div className="flex flex-col">
                             <span className="text-gray-200 font-semibold text-lg">Location</span>
-                            <span className="text-gray-400">Surat, Gujarat</span>
+                            <span className="text-gray-400">Hyderabad, Telangana</span>
                         </div>
                     </div>
                 </div>

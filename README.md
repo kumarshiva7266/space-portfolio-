@@ -1,4 +1,4 @@
-# 🚀 Jeimeen's Portfolio - Modern 3D Portfolio Website
+# 🚀 Shiv's Portfolio - Modern 3D Portfolio Website
 
 A stunning, interactive portfolio website built with Next.js 14, featuring smooth animations, 3D elements, and a modern UI/UX design. This portfolio showcases my skills, projects, experience, and provides multiple ways to get in touch.
 
@@ -88,10 +88,8 @@ A stunning, interactive portfolio website built with Next.js 14, featuring smoot
 ## 📧 Contact
 
 - **Email**: jeimeen3001@gmail.com
-- **LinkedIn**: [Jeimeen Chaudhari](https://www.linkedin.com/in/jeimeen-chaudhari-3a680028b/)
+- **LinkedIn**: [Shiv Prasad](https://www.linkedin.com/in/jeimeen-chaudhari-3a680028b/)
 - **GitHub**: [@JeimeenChaudhari](https://github.com/JeimeenChaudhari)
-- **Instagram**: [@jeimeen_editzzz](https://www.instagram.com/jeimeen_editzzz/)
-- **WhatsApp**: +91 9316101640
 
 ## 🙏 Acknowledgments
 
@@ -106,6 +104,6 @@ This project is under the [MIT License](LICENSE).
 
 ---
 
-**Built with ❤️ by Jeimeen Chaudhari**
+**Built with ❤️ by Shiv Prasad**
 
 *If you found this portfolio helpful, please consider giving it a ⭐ on GitHub!*

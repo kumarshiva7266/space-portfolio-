@@ -25,7 +25,7 @@ Have an idea to improve the portfolio? Great! Please:
 
 1. **Fork the repository**
    ```bash
-   git clone https://github.com/JeimeenChaudhari/your-portfolio-repo.git
+   git clone https://github.com/JeimeenChaudhari/CJ-S-Portfolio.git
    ```
 
 2. **Create a feature branch**
