@@ -54,7 +54,7 @@ export const HeroContent = () => {
           </div>
           <div className="order-1 lg:order-2 relative w-32 h-32 sm:w-36 sm:h-36 md:w-40 md:h-40 rounded-full overflow-hidden border-2 border-purple-500 shadow-lg shadow-purple-500/50 flex-shrink-0">
             <Image
-              src="/shivakumar.JPG"
+              src="/shivakumar.jpg"
               alt="Shiv Prasad"
               fill
               className="object-cover"
