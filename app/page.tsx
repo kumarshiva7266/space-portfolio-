@@ -2,8 +2,9 @@ import { Encryption } from "@/components/main/encryption";
 import { Hero } from "@/components/main/hero";
 import { Projects } from "@/components/main/projects";
 import { Skills } from "@/components/main/skills";
-import { Contact } from "@/components/main/contact";
+import Contact from "@/components/main/contact";
 import { Experience } from "@/components/main/experience";
+import { Certificates } from "@/components/main/certificates";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
         <Encryption />
         <Experience />
         <Projects />
+        <Certificates />
         <Contact />
       </div>
     </main>

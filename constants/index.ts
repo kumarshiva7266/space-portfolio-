@@ -1,9 +1,7 @@
 import { FaYoutube, FaFacebook, FaWhatsapp } from "react-icons/fa";
 import {
-  RxDiscordLogo,
   RxGithubLogo,
   RxInstagramLogo,
-  RxTwitterLogo,
   RxLinkedinLogo,
 } from "react-icons/rx";
 import { MdFeedback, MdEmail } from "react-icons/md";
@@ -93,27 +91,23 @@ export const SOCIALS = [
   {
     name: "Instagram",
     icon: RxInstagramLogo,
-    link: "https://www.instagram.com/jeimeen_editzzz/",
+    link: "https://www.instagram.com/_s.h.i.v.a1/",
   },
   {
     name: "Facebook",
     icon: FaFacebook,
-    link: "https://facebook.com",
+    link: "https://www.facebook.com/07Shivakumar",
   },
-  {
-    name: "Twitter",
-    icon: RxTwitterLogo,
-    link: "https://x.com/Jeimeen3031",
-  },
+  
   {
     name: "GitHub",
     icon: RxGithubLogo,
-    link: "https://github.com/JeimeenChaudhari",
+    link: "https://github.com/kumarshiva7266",
   },
   {
     name: "LinkedIn",
     icon: RxLinkedinLogo,
-    link: "https://www.linkedin.com/in/jeimeen-chaudhari-3a680028b/",
+    link: "https://www.linkedin.com/in/shiv-prasad-99a524346/",
   },
 ] as const;
 
@@ -260,26 +254,35 @@ export const OTHER_SKILL = [
 
 export const EXPERIENCE_DATA = [
   {
-    role: "AI/ML Training",
-    company: "Shell Edunet (Green Skills & AI Lab)",
-    duration: "Jul 2025 — Nov 2025",
-    description: "Completed advanced training in Artificial Intelligence and Machine Learning. Gained practical skills in supervised/unsupervised learning, data preprocessing, and model evaluation. Worked on hands-on projects involving Python, data visualization (Plotly, Matplotlib), and AI-powered applications. Self-motivated, with a strong sense of personal responsibility. Excellent communication skills, both verbal and written. Proven ability to learn quickly and adapt to new situations. Skilled at working independently and collaboratively in a team environment.",
-    technologies: ["Python", "AI/ML", "Plotly", "Matplotlib", "Data Preprocessing", "Model Evaluation"],
+    role: "Full Stack Development Intern",
+    company: "Cognifyz Technologies",
+    duration: "Oct 2025 — Nov 2025",
+    description: "Worked as a Full Stack Development Intern at Cognifyz Technologies, demonstrating remarkable dedication, sincerity, and a strong desire to learn. Exhibited exceptional coordination skills and effective communication abilities with attention to detail. Consistently approached new assignments and challenges with enthusiasm, showcasing passion for Full Stack Development. Gained hands-on experience in building web applications using modern technologies and frameworks.",
+    technologies: ["Full Stack Development", "Web Development", "React", "Node.js", "Database Management"],
+  },
+  
+  {
+    role: "AI & ML Intern",
+    company: "Elevate Labs",
+    duration: "Apr 2025 — May 2025",
+    description: "Successfully completed the AI & ML Internship at Elevate Labs, demonstrating exceptional skills and dedication in contributing to real-world projects and tasks. Recognized as Best Performer for commitment, analytical thinking, and professionalism exhibited throughout the internship period. Gained practical experience in artificial intelligence and machine learning applications, working on innovative projects and developing problem-solving skills.",
+    technologies: ["AI/ML", "Python", "Machine Learning", "Data Analysis", "Problem Solving"],
   },
   {
-    role: "Machine Learning Intern",
-    company: "Machine Learning",
-    duration: "10-8-25 to 10-11-25",
-    description: "I completed an internship at Unified Mentor where I built four ML projects: Fraud Detection, Lung Cancer Prediction, Phone Price Prediction, and Heart Disease Prediction. I learned data preprocessing, model training, evaluation, and deployment. The experience strengthened my practical machine-learning skills and improved my end-to-end project execution.",
-    technologies: ["Python", "Streamlit", "Machine Learning", "Pandas", "Scikit-learn", "XGBoost"],
+    role: "Full Stack Web Development Intern",
+    company: "CODTECH IT SOLUTIONS",
+    duration: "Mar 2025 — Apr 2025",
+    description: "Successfully completed the internship program at CODTECH IT SOLUTIONS in Full Stack Web Development with unwavering dedication. Gained comprehensive experience in both frontend and backend technologies, working on real-world web development projects. Developed skills in building responsive and scalable web applications using modern frameworks and tools. Enhanced understanding of full-stack architecture and best practices in software development.",
+    technologies: ["Full Stack Development", "HTML", "CSS", "JavaScript", "React", "Node.js", "MongoDB"],
   },
+  
 
 ] as const;
 
 export const EDUCATION_DATA = [
   {
-    degree: "Bachelor of Engineering in Computer Engineering",
-    institution: "Gec(Surat)",
+    degree: "B.Tech Computer Science Engineering(AI/ML)",
+    institution: "Pallavi Engineering College(Hyderabad)",
     duration: "2023 - 2027",
     description: "Focused on software development, data structures, algorithms, and machine learning.",
   },
@@ -287,41 +290,40 @@ export const EDUCATION_DATA = [
 
 export const PROJECTS = [
   {
-    title: "Batman-Theme-Website",
+    title: "E-Cell Club Event Ticket Booking Website",
     description:
-      'interactive web experience inspired by the Batman universe. It delivers a cinematic UI with smooth animations, dark-themed aesthetics, and engaging transitions. Built for showcasing creativity and frontend skills, it highlights modern design, responsiveness, and a premium user interface tailored for an immersive browsing experience.',
-    image: "/projects/batman-cj.png",
-    link: "https://batman-cj.vercel.app/",
-    githubLink: "https://github.com/JeimeenChaudhari/Batman_CJ",
-    techStack: ["Next.js", "React", "Tailwind CSS", "Framer Motion", "Vercel"],
+      "Developed a full-featured event ticket booking platform for the E-Cell club with Razorpay real-time payment gateway integration for secure transactions. Enabled live ticket booking, payment confirmation, and transaction validation. Designed a clean and responsive UI for smooth user experience during high traffic events with secure handling of user and payment data.",
+    image: "/projects/1.PNG",
+    link: "https://ecellclub.vercel.app/",
+    githubLink: "#",
+    techStack: ["HTML", "CSS", "JavaScript", "Razorpay API", "Firebase"],
   },
   {
-    title: "Typing Speed Test",
+    title: "Face Recognition Attendance System",
     description:
-      "A fast, interactive typing speed tester built with React. It measures your typing speed in Words Per Minute (WPM), tracks accuracy, mistakes, and shows detailed results after completion. Perfect for improving typing skills with real-time feedback and a modern UI.",
-    image: "/projects/Typing_Speed_Test.jpg",
-    link: "https://jeimeenchaudhari.github.io/Typing_speed_test/",
-    githubLink: "https://github.com/JeimeenChaudhari/Typing_speed_test",
-    techStack: ["React", "Vite", "JavaScript", "gh-pages"],
-  },
-
-  {
-    title: "Fraud-detction Streamlit",
-    description:
-      'Made Project Of Unified Mentor For Internship,A Streamlit app that utilizes machine learning algorithms to detect fraudulent activities in financial transactions, providing users with real-time analysis and insights.',
-    image: "/projects/project5.jpg",
-    link: "https://fraud-detection-ump1.streamlit.app/",
-    githubLink: "https://github.com/JeimeenChaudhari/fraud_detection-UMP1",
-    techStack: ['Streamlit', 'Python', 'Scikit-learn', 'Plotly'],
+      "Built an AI-powered attendance system using Python and OpenCV with real-time face recognition and duplicate attendance prevention. Integrated Firebase Firestore for cloud-based student data storage. Added features like CSV export, error handling, and interactive GUI for seamless attendance management.",
+    image: "/projects/2.png",
+    link: "#",
+    githubLink: "#",
+    techStack: ["Python", "OpenCV", "Firebase", "Tkinter", "Machine Learning"],
   },
   {
-    title: "Battery_BMS_Dashboard",
+    title: "Jarvis Voice Assistant",
     description:
-      "A comprehensive dashboard for monitoring and managing battery management systems (BMS) in electric vehicles, providing real-time data visualization and analytics.",
-    image: "/projects/Battery-Bms.jpg",
-    link: "https://bms-dashboardflow.streamlit.app/",
-    githubLink: "https://github.com/JeimeenChaudhari/BMS_dashboard",
-    techStack: ['Streamlit', 'Python', 'Pandas', 'DashBoard'],
+      "Created a voice-controlled assistant capable of executing system commands with speech recognition and text-to-speech automation. Designed a Siri-like hover animation for improved UI interaction. Optimized assistant responses for smooth and fast execution with intelligent command processing.",
+    image: "/projects/3.png",
+    link: "#",
+    githubLink: "#",
+    techStack: ["Python", "Speech Recognition", "Automation"],
+  },
+  {
+    title: "EV India – Electric Vehicle Awareness Website",
+    description:
+      "Developed a complete EV-focused web platform promoting electric vehicles in India. Displayed vehicle specifications such as range, top speed, and waiting period. Implemented login/signup functionality and reusable vehicle cards. Focused on responsive design and UI consistency for enhanced user engagement.",
+    image: "/projects/4.png",
+    link: "#",
+    githubLink: "#",
+    techStack: ["HTML", "CSS", "JavaScript"],
   },
 ] as const;
 
@@ -330,90 +332,99 @@ export const PROJECTS_BY_CATEGORY = [
     category: "Web Development",
     data: [
       {
-        title: "Typing Speed Test",
+        title: "E-Cell Club Event Ticket Booking Website",
         description:
-          "A fast, interactive typing speed tester built with React. It measures your typing speed in Words Per Minute (WPM), tracks accuracy, mistakes, and shows detailed results after completion. Perfect for improving typing skills with real-time feedback and a modern UI.",
-        image: "/projects/Typing_Speed_Test.jpg",
-        link: "https://jeimeenchaudhari.github.io/Typing_speed_test/",
-        githubLink: "https://github.com/JeimeenChaudhari/Typing_speed_test",
-        techStack: ["React", "Vite", "JavaScript", "gh-pages"],
+          "Developed a full-featured event ticket booking platform for the E-Cell club with Razorpay real-time payment gateway integration for secure transactions. Enabled live ticket booking, payment confirmation, and transaction validation. Designed a clean and responsive UI for smooth user experience during high traffic events with secure handling of user and payment data.",
+        image: "/projects/1.PNG",
+        link: "#",
+        githubLink: "#",
+        techStack: ["HTML", "CSS", "JavaScript", "Razorpay API", "Firebase"],
       },
       {
-        title: "Chattube-AI",
+        title: "EV India – Electric Vehicle Awareness Website",
         description:
-          'ChatTube AI is an interactive web tool that transforms any YouTube video into a smart conversation. Just paste a link and start asking questions. It instantly provides summaries, insights, timestamps, explanations, and topic breakdowns, helping you learn faster, understand deeper, and extract key information without watching the entire video.',
-        image: "/projects/Chattube-ai.png",
-        link: "https://chattube-ai.vercel.app/",
-        githubLink: "https://github.com/JeimeenChaudhari/Chattube_AI",
-        techStack: ["Next.js", "React", "Tailwind CSS", "Vercel", "AI Integration (Gemini / OpenAI)"],
+          "Developed a complete EV-focused web platform promoting electric vehicles in India. Displayed vehicle specifications such as range, top speed, and waiting period. Implemented login/signup functionality and reusable vehicle cards. Focused on responsive design and UI consistency for enhanced user engagement.",
+        image: "/projects/4.png",
+        link: "#",
+        githubLink: "#",
+        techStack: ["HTML", "CSS", "JavaScript"],
       },
       {
-        title: "Batman-Theme-website",
+        title: "Stayly – Hotel Booking Website",
         description:
-          'interactive web experience inspired by the Batman universe. It delivers a cinematic UI with smooth animations, dark-themed aesthetics, and engaging transitions. Built for showcasing creativity and frontend skills, it highlights modern design, responsiveness, and a premium user interface tailored for an immersive browsing experience.',
-        image: "/projects/batman-cj.png",
-        link: "https://batman-cj.vercel.app/",
-        githubLink: "https://github.com/JeimeenChaudhari/Batman_CJ",
-        techStack: ["Next.js", "React", "Tailwind CSS", "Framer Motion", "Vercel"],
+          "Built a hotel booking platform with real-time database integration. Implemented Firebase authentication and booking management. Added an AI chatbot to assist users with queries. Improved UI/UX for enhanced customer engagement and seamless booking experience.",
+        image: "/projects/5.png",
+        link: "#",
+        githubLink: "#",
+        techStack: ["HTML", "CSS", "JavaScript", "Firebase"],
+      },
+      {
+        title: "Disease Information System",
+        description:
+          "Designed a web application where users can search diseases and view detailed information. Displayed symptoms, prevention methods, medicines, and images. Created a structured and user-friendly interface for easy navigation and quick access to health information.",
+        image: "/projects/project1.jpg",
+        link: "#",
+        githubLink: "#",
+        techStack: ["HTML", "CSS", "JavaScript"],
+      },
+      {
+        title: "Weather Forecast Application",
+        description:
+          "Developed a real-time weather application using external APIs. Displayed temperature, humidity, wind speed, and weather conditions. Implemented location-based weather fetching and responsive UI for accurate weather updates.",
+        image: "/projects/10.png",
+        link: "#",
+        githubLink: "#",
+        techStack: ["HTML", "CSS", "JavaScript", "Weather API"],
+      },
+      {
+        title: "DNews – Progressive Web App (PWA)",
+        description:
+          "Built a news application that fetches live news using a public News API. Implemented real-time updates, categories, and responsive layout. Optimized the app for PWA features such as fast loading and offline support for enhanced user experience.",
+        image: "/projects/3.png",
+        link: "#",
+        githubLink: "#",
+        techStack: ["HTML", "CSS", "JavaScript", "News API", "PWA"],
+      },
+      {
+        title: "QDrop – Airdrop-like File Sharing Application",
+        description:
+          "Developed QDrop, a file-sharing system inspired by Apple AirDrop. Enabled wireless data transfer between nearby devices, including iPhone compatibility concepts. Focused on fast, secure, and seamless file sharing experience with modern UI.",
+        image: "/projects/9.png",
+        link: "#",
+        githubLink: "#",
+        techStack: ["Android", "Web Technologies", "Bluetooth", "NFC"],
       },
     ],
   },
   {
-    category: "ML(Machine Learning)",
+    category: "AI/ML & Data Processing",
     data: [
       {
-        title: "Battery_BMS_Dashboard",
+        title: "Face Recognition Attendance System",
         description:
-          "A comprehensive dashboard for monitoring and managing battery management systems (BMS) in electric vehicles, providing real-time data visualization and analytics.",
-        image: "/projects/Battery-Bms.jpg",
-        link: "https://bms-dashboardflow.streamlit.app/",
-        githubLink: "https://github.com/JeimeenChaudhari/BMS_dashboard",
-        techStack: ['Streamlit', 'Python', 'Pandas', 'DashBoard'],
+          "Built an AI-powered attendance system using Python and OpenCV with real-time face recognition and duplicate attendance prevention. Integrated Firebase Firestore for cloud-based student data storage. Added features like CSV export, error handling, and interactive GUI for seamless attendance management.",
+        image: "/projects/2.png",
+        link: "#",
+        githubLink: "#",
+        techStack: ["Python", "OpenCV", "Firebase", "Tkinter", "Machine Learning"],
       },
       {
-        title: "Cell System",
+        title: "Jarvis Voice Assistant",
         description:
-          "An advanced battery cell management system designed to optimize performance, enhance safety, and extend the lifespan of battery cells through intelligent monitoring and control mechanisms.",
-        image: "/projects/Cell-system.png",
-        link: "https://cellsystem.streamlit.app/",
-        githubLink: "https://github.com/JeimeenChaudhari/CellSystem",
-        techStack: ['Streamlit', 'Python', 'Pandas', 'Plotly'],
+          "Created a voice-controlled assistant capable of executing system commands with speech recognition and text-to-speech automation. Designed a Siri-like hover animation for improved UI interaction. Optimized assistant responses for smooth and fast execution with intelligent command processing.",
+        image: "/projects/jarvis1.jpg",
+        link: "#",
+        githubLink: "#",
+        techStack: ["Python", "Speech Recognition", "Automation"],
       },
       {
-        title: "Fraud-detction Straemlit Machine Learning",
+        title: "Big Data Processing & Analytics System (SAP-Oriented)",
         description:
-          "Made Project Of Unified Mentor For Internship,A Streamlit app that utilizes machine learning algorithms to detect fraudulent activities in financial transactions, providing users with real-time analysis and insights.",
-        image: "/projects/project5.jpg",
-        link: "https://fraud-detection-ump1.streamlit.app/",
-        githubLink: "https://github.com/JeimeenChaudhari/fraud_detection-UMP1",
-        techStack: ['Streamlit', 'Python', 'Scikit-learn', 'Pandas', 'Plotly', 'Machine Learning'],
-      },
-      {
-        title: "Heart Disease Predictio Sttreamlit App",
-        description:
-          "Made Project Of Unified Mentor For Internship,A Streamlit app that utilizes machine learning algorithms to detect fraudulent activities in financial transactions, providing users with real-time analysis and insights.",
+          "Developed a Python-based backend for big data ingestion using Apache Spark for distributed data processing. Integrated with SAP HANA Data Lake to support a lakehouse architecture. Designed the system for scalability and cloud deployment with enterprise-grade performance.",
         image: "/projects/project6.jpg",
-        link: "https://heart-disease-ump2.streamlit.app/",
-        githubLink: "https://github.com/JeimeenChaudhari/heart-Disease-UMP2",
-        techStack: ['Streamlit', 'Python', 'Scikit-learn', 'Pandas', 'Plotly', 'Machine Learning'],
-      },
-      {
-        title: "Lung Cancer Prediction Streamlit App",
-        description:
-          "Made Project Of Unified Mentor For Internship,A Streamlit app that utilizes machine learning algorithms to detect fraudulent activities in financial transactions, providing users with real-time analysis and insights.",
-        image: "/projects/project1.jpg",
-        link: "https://fraud-detection-ump1.streamlit.app/",
-        githubLink: "https://github.com/JeimeenChaudhari/lung_cancer-UMP3",
-        techStack: ['Streamlit', 'Python', 'Scikit-learn', 'Pandas', 'Plotly', 'Machine Learning'],
-      },
-      {
-        title: "Mobile Phone Price Prediction Streamlit App",
-        description:
-          "Made Project Of Unified Mentor FFor Internship,A Streamlit app that utilizes machine learning algorithms to detect fraudulent activities in financial transactions, providing users with real-time analysis and insights.",
-        image: "/projects/Project3.jpg",
-        link: "https://fraud-detection-ump1.streamlit.app/",
-        githubLink: "https://github.com/JeimeenChaudhari/Mobile-Phone-Pricing-UMP4",
-        techStack: ['Streamlit', 'Python', 'Scikit-learn', 'Pandas', 'Plotly', 'Machine Learning'],
+        link: "#",
+        githubLink: "#",
+        techStack: ["Python", "Apache Spark", "SAP HANA", "Docker"],
       },
     ],
   },
@@ -427,18 +438,14 @@ export const FOOTER_DATA = [
       {
         name: "YouTube",
         icon: FaYoutube,
-        link: "https://youtube.com/@jeimen_editzzz",
+        link: "https://www.youtube.com/@Malvem...123",
       },
       {
         name: "GitHub",
         icon: RxGithubLogo,
-        link: "https://github.com/JeimeenChaudhari",
+        link: "https://github.com/kumarshiva7266",
       },
-      {
-        name: "Discord",
-        icon: RxDiscordLogo,
-        link: "https://discord.gg/v5rthNq8hr",
-      },
+      
     ],
   },
   {
@@ -447,17 +454,13 @@ export const FOOTER_DATA = [
       {
         name: "Instagram",
         icon: RxInstagramLogo,
-        link: "https://instagram.com/jeimeen_Editzzz",
+        link: "https://www.instagram.com/_s.h.i.v.a1/",
       },
-      {
-        name: "Twitter",
-        icon: RxTwitterLogo,
-        link: "https://x.com/Jeimeen3031",
-      },
+      
       {
         name: "Linkedin",
         icon: RxLinkedinLogo,
-        link: "https://www.linkedin.com/in/jeimeen-chaudhari-3a680028b/",
+        link: "https://www.linkedin.com/in/shiv-prasad-99a524346/",
       },
     ],
   },
@@ -472,12 +475,12 @@ export const FOOTER_DATA = [
       {
         name: "WhatsApp",
         icon: FaWhatsapp,
-        link: "https://wa.me/919316101640",
+        link: "https://wa.me/917266990591",
       },
       {
         name: "Contact Me",
         icon: MdEmail,
-        link: "mailto:jeimeen3001@gmail.com",
+        link: "mailto:shiva.cloudray0303@gmail.com",
       },
     ],
   },
@@ -503,5 +506,5 @@ export const NAV_LINKS = [
 ] as const;
 
 export const LINKS = {
-  sourceCode: "https://github.com/JeimeenChaudhari/CJ-S-Portfolio",
+  sourceCode: "",
 };

@@ -99,26 +99,32 @@ export const ProjectCard = ({
           ))}
         </div>
 
-        <div className="mt-auto pt-4 flex gap-4">
-          <Link
-            href={githubLink}
-            target="_blank"
-            rel="noreferrer noopener"
-            className="flex items-center gap-2 px-4 py-2 rounded-lg bg-[#2A0E61] text-white hover:bg-purple-600 transition-colors duration-300"
-          >
-            <RxGithubLogo size={20} />
-            <span>Code</span>
-          </Link>
-          <Link
-            href={link}
-            target="_blank"
-            rel="noreferrer noopener"
-            className="flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-purple-500 to-cyan-500 text-white hover:shadow-lg hover:shadow-purple-500/50 transition-all duration-300"
-          >
-            <RxExternalLink size={20} />
-            <span>Live Link</span>
-          </Link>
-        </div>
+        {(link !== "#" || githubLink !== "#") && (
+          <div className="mt-auto pt-4 flex gap-4">
+            {githubLink !== "#" && (
+              <Link
+                href={githubLink}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="flex items-center gap-2 px-4 py-2 rounded-lg bg-[#2A0E61] text-white hover:bg-purple-600 transition-colors duration-300"
+              >
+                <RxGithubLogo size={20} />
+                <span>Code</span>
+              </Link>
+            )}
+            {link !== "#" && (
+              <Link
+                href={link}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-purple-500 to-cyan-500 text-white hover:shadow-lg hover:shadow-purple-500/50 transition-all duration-300"
+              >
+                <RxExternalLink size={20} />
+                <span>Live Link</span>
+              </Link>
+            )}
+          </div>
+        )}
       </div>
     </div>
   );
