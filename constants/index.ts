@@ -293,7 +293,7 @@ export const PROJECTS = [
     title: "E-Cell Club Event Ticket Booking Website",
     description:
       "Developed a full-featured event ticket booking platform for the E-Cell club with Razorpay real-time payment gateway integration for secure transactions. Enabled live ticket booking, payment confirmation, and transaction validation. Designed a clean and responsive UI for smooth user experience during high traffic events with secure handling of user and payment data.",
-    image: "/projects/1.PNG",
+    image: "/projects/1.png",
     link: "https://ecellclub.vercel.app/",
     githubLink: "#",
     techStack: ["HTML", "CSS", "JavaScript", "Razorpay API", "Firebase"],
@@ -335,7 +335,7 @@ export const PROJECTS_BY_CATEGORY = [
         title: "E-Cell Club Event Ticket Booking Website",
         description:
           "Developed a full-featured event ticket booking platform for the E-Cell club with Razorpay real-time payment gateway integration for secure transactions. Enabled live ticket booking, payment confirmation, and transaction validation. Designed a clean and responsive UI for smooth user experience during high traffic events with secure handling of user and payment data.",
-        image: "/projects/1.PNG",
+        image: "/projects/1.png",
         link: "#",
         githubLink: "#",
         techStack: ["HTML", "CSS", "JavaScript", "Razorpay API", "Firebase"],
