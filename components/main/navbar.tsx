@@ -39,11 +39,11 @@ export const Navbar = () => {
   // Replace these with your actual certificate imports
   const certificates = [
     { id: 1, src: "/generative ai course.jpg", title: "Certificate 1" },
-    { id: 2, src: "/1.PNG", title: "Certificate 2" },
-    { id: 3, src: "/2.PNG", title: "Certificate 3" },
-    { id: 4, src: "/3.PNG", title: "Certificate 4" },
-    { id: 5, src: "/4.PNG", title: "Certificate 5" },
-    { id: 6, src: "/5.PNG", title: "Certificate 6" },
+    { id: 2, src: "/1.png", title: "Certificate 2" },
+    { id: 3, src: "/2.png", title: "Certificate 3" },
+    { id: 4, src: "/3.png", title: "Certificate 4" },
+    { id: 5, src: "/4.png", title: "Certificate 5" },
+    { id: 6, src: "/5.png", title: "Certificate 6" },
     { id: 7, src: "/15.jpg", title: "Certificate 7" },
     { id: 8, src: "/16.jpg", title: "Certificate 8" },
     { id: 9, src: "/17.jpg", title: "Certificate 9" },
@@ -58,7 +58,7 @@ export const Navbar = () => {
           <div className="flex items-center">
             <div onClick={() => setIsImageModalOpen(true)}>
               <Image
-                src="/kumar.PNG"
+                src="/kumar.png"
                 alt="Logo"
                 width={50}
                 height={50}
@@ -180,7 +180,7 @@ export const Navbar = () => {
               onClick={(e) => e.stopPropagation()}
             >
               <Image
-                src="/shiva.JPG"
+                src="/shiva.jpg"
                 alt="Shiva"
                 width={800}
                 height={800}

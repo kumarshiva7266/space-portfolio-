@@ -10,11 +10,11 @@ export const Certificates = () => {
 
   const certificates = [
     { id: 1, src: "/generative ai course.jpg", title: "Generative AI Certificate" },
-    { id: 2, src: "/1.PNG", title: "Web Development Certificate" },
-    { id: 3, src: "/2.PNG", title: "JavaScript Mastery" },
-    { id: 4, src: "/3.PNG", title: "React Specialist" },
-    { id: 5, src: "/4.PNG", title: "Full Stack Development" },
-    { id: 6, src: "/5.PNG", title: "Cloud Computing" },
+    { id: 2, src: "/1.png", title: "Web Development Certificate" },
+    { id: 3, src: "/2.png", title: "JavaScript Mastery" },
+    { id: 4, src: "/3.png", title: "React Specialist" },
+    { id: 5, src: "/4.png", title: "Full Stack Development" },
+    { id: 6, src: "/5.png", title: "Cloud Computing" },
   ];
 
   return (
