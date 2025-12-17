@@ -43,7 +43,7 @@ export const Certificates = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-gray-400 text-center max-w-3xl text-lg"
           >
-            Here are some of the certificates I've earned throughout my learning journey.
+            Here are some of the certificates I&apos;ve earned throughout my learning journey.
           </motion.p>
         </motion.div>
 

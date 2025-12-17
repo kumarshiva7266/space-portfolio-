@@ -26,7 +26,7 @@ const Contact = () => {
           </h1>
           <div className="w-20 h-1 bg-gradient-to-r from-purple-500 to-cyan-500 mx-auto mb-6"></div>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            Feel free to reach out to me for any questions or opportunities. I'll get back to you as soon as possible!
+            Feel free to reach out to me for any questions or opportunities. I&apos;ll get back to you as soon as possible!
           </p>
         </div>
 
