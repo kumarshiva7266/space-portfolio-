@@ -46,7 +46,7 @@ export const Navbar = () => {
     { id: 6, src: "/5.PNG", title: "Certificate 6" },
     { id: 7, src: "/15.jpg", title: "Certificate 7" },
     { id: 8, src: "/16.jpg", title: "Certificate 8" },
-    { id: 9, src: "/18.jpg", title: "Certificate 9" },
+    { id: 9, src: "/17.jpg", title: "Certificate 9" },
   ];
 
   return (
