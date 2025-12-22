@@ -97,8 +97,8 @@ export const HeroContent = () => {
           >
             <StatisticItem number="2+" label="Years Experience" />
             <StatisticItem number="15+" label="Projects Done" />
-            <StatisticItem number="10+" label="Technologies" />
-            <StatisticItem number="10+" label="Happy Clients" />
+            <StatisticItem number="12+" label="Technologies" />
+            <StatisticItem number="20+" label="Happy Clients" />
           </motion.div>
         </motion.div>
       </div>
